@@ -6,29 +6,30 @@
     <title>AI Recipe Generator</title>
     <link rel="stylesheet" href="style.css" />
     <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="https://unpkg.com/axios@1.13.2/dist/axios.min.js"></script>
   </head>
   <body>
-    <h1>AI Recipe Generator</h1>
+    <h1>Recipe Generator</h1>
     <div class="container">
       <form action="">
         <input
           type="text"
           name=""
           id="instruction-input"
-          placeholder="What's for dinner?"
+          placeholder="What do we want to cook today😋?"
           autofocus
         />
         <input type="submit" value="Generate" id="generate-btn" />
         <small>i.e Pasta, Pilau</small>
       </form>
-     
-      <div class="response">
-        <div id="typewriter"></div>
+
+      <div id="typewriter" class="response">
+
       </div>
     </div>
     <footer>
-      This project is coded by <a href="">CarolKithinji</a>, is open source on <a href="">github</a>  and is
-      hosted on <a href="">netlify</a> .
+      This project is coded by <a href="">CarolKithinji</a>, is open source on
+      <a href="">github</a> and is hosted on <a href="">netlify</a> .
     </footer>
     <script src="script.js"></script>
   </body>
