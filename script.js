@@ -32,7 +32,7 @@ function handleClick(event) {
     responseText.innerHTML = "🧑‍🍳Generating recipe...";
   }
 
-  let apiKey = "REPLACE_ME";
+  let apiKey = window.apiKey;
   let context =
     "You are the a culinary engine. Your goal is to transform a single-word or short-phrase input into a high-speed, minimalist recipe that can be prepared in under 20 minutes. provide clear, concise instructions and a brief list of ingredients. Focus on simplicity and speed, ensuring that the recipe is easy to follow and quick to prepare.  Do not add any additional commentary or information beyond the recipe itself.Use the following format: <strong>Ingredients:</strong><br>list of ingredients<br><strong>Instructions:</strong><br>step-by-step instructions.<br>End with a fun cooking tip related to the recipe.";
   let prompt = ` Generate a quick recipe for ${userInput}. `;
