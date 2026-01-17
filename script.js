@@ -16,8 +16,6 @@ function generateRecipe(response) {
   });
 }
 
-
-
 function handleClick(event) {
   event.preventDefault();
   let userInput = document.querySelector("#instruction-input").value;
@@ -42,3 +40,6 @@ function handleClick(event) {
 }
 let button = document.querySelector("#generate-btn");
 button.addEventListener("click", handleClick);
+
+
+
